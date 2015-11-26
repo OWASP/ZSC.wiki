@@ -24,5 +24,6 @@ Go to download page, and download last version in github. Extract and run instal
 Please visit [WIKI](http://zsc.z3r0d4y.com/wiki/) on website to see all helps.
 
 ### Project Contributors
-[Ali Razmjoo](ali.razmjoo@owasp.org)
-[Johanna Curiel](johanna.curiel@owasp.org)
+[Ali Razmjoo](mailto:ali.razmjoo@owasp.org)
+
+[Johanna Curiel](mailto:johanna.curiel@owasp.org)

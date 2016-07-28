@@ -25,9 +25,9 @@ Go to download page, and download last version in github. Extract and run instal
 * All inputs data could in GET or POST Method
 
 * Show all payloads 
-`http://api.z3r0d4y.com/v2/?api_name=zsc&payload=show_all`
+```http://api.z3r0d4y.com/v2/?api_name=zsc&payload=show_all```
 * Search in payloads 
-`http://api.z3r0d4y.com/v2/?api_name=zsc&payload=show_all&limit=windows`
+```http://api.z3r0d4y.com/v2/?api_name=zsc&payload=show_all&limit=windows```
 
 * Generating shellcode
 

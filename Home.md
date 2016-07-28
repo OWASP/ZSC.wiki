@@ -19,9 +19,21 @@ Go to download page, and download last version in github. Extract and run instal
 
 `wget https://github.com/Ali-Razmjoo/OWASP-ZSC/archive/master.zip -O owasp-zsc.zip && unzip owasp-zsc.zip && rm -rf owasp-zsc.zip && mv OWASP-ZSC-master owasp-zsc && cd owasp-zsc && python installer.py`
 
-## How to generate shellcode with OWASP ZSC?
+## API
 
-Please visit [WIKI](http://zsc.z3r0d4y.com/wiki/) on website to see all helps.
+* New API URL: [http://api.z3r0d4y.com/v2](http://api.z3r0d4y.com/v2)
+* All inputs data could in GET or POST Method
+```
+show all payloads:
+http://api.z3r0d4y.com/v2/?api_name=zsc&payload=show_all
 
-### Project Contributors
-[Ali Razmjoo](mailto:ali.razmjoo@owasp.org) , [Johanna Curiel](mailto:johanna.curiel@owasp.org)
+search in payloads:
+http://api.z3r0d4y.com/v2/?api_name=zsc&payload=show_all&limit=windows
+
+generating shellcode: 
+http://api.z3r0d4y.com/v2/?api_name=zsc&payload=windows_x86/add_admin/none&input=user~~~pass
+http://api.z3r0d4y.com/v2/?api_name=zsc&payload=windows_x86/add_admin/xor_0x41424344&input=user~~~pass
+
+http://api.z3r0d4y.com/v2/
+POST: api_name=zsc&payload=perl/simple_hex&input=print%20%22a%22%3B%0Aif%20%281%3D%3D1%29%7B%0Aprint%20%22b%22%3B%0A%7D
+```

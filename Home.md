@@ -24,8 +24,10 @@ Go to download page, and download last version in github. Extract and run instal
 * New API URL [http://api.z3r0d4y.com/v2](http://api.z3r0d4y.com/v2)
 * All inputs data could in GET or POST Method
 
-* Show all payloads `http://api.z3r0d4y.com/v2/?api_name=zsc&payload=show_all`
-* Search in payloads `http://api.z3r0d4y.com/v2/?api_name=zsc&payload=show_all&limit=windows`
+* Show all payloads 
+`http://api.z3r0d4y.com/v2/?api_name=zsc&payload=show_all`
+* Search in payloads 
+`http://api.z3r0d4y.com/v2/?api_name=zsc&payload=show_all&limit=windows`
 
 * Generating shellcode
 

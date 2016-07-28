@@ -21,19 +21,20 @@ Go to download page, and download last version in github. Extract and run instal
 
 ## API
 
-* New API URL: [http://api.z3r0d4y.com/v2](http://api.z3r0d4y.com/v2)
+* New API URL [http://api.z3r0d4y.com/v2](http://api.z3r0d4y.com/v2)
 * All inputs data could in GET or POST Method
+
+* Show all payloads `http://api.z3r0d4y.com/v2/?api_name=zsc&payload=show_all`
+* Search in payloads `http://api.z3r0d4y.com/v2/?api_name=zsc&payload=show_all&limit=windows`
+
+* Generating shellcode
+
 ```
-show all payloads:
-http://api.z3r0d4y.com/v2/?api_name=zsc&payload=show_all
-
-search in payloads:
-http://api.z3r0d4y.com/v2/?api_name=zsc&payload=show_all&limit=windows
-
-generating shellcode: 
 http://api.z3r0d4y.com/v2/?api_name=zsc&payload=windows_x86/add_admin/none&input=user~~~pass
 http://api.z3r0d4y.com/v2/?api_name=zsc&payload=windows_x86/add_admin/xor_0x41424344&input=user~~~pass
-
+```
+* Generating obfuscate code
+```
 http://api.z3r0d4y.com/v2/
 POST: api_name=zsc&payload=perl/simple_hex&input=print%20%22a%22%3B%0Aif%20%281%3D%3D1%29%7B%0Aprint%20%22b%22%3B%0A%7D
 ```

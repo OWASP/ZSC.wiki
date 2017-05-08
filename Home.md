@@ -6,7 +6,7 @@ OWASP ZeroDay Cyber Research Shellcoder [Generator] is an open source software i
 
 ## Usage of shellcodes
 
-Shellcodesare small codes in assembly which could be use as the payload in software exploiting. Other usages are in malwares, bypassing antiviruses, obfuscated codes and etc.
+Shellcodes are small codes in assembly which could be use as the payload in software exploiting. Other usages are in malwares, bypassing antiviruses, obfuscated codes and etc.
 
 ## Why use OWASP ZSC ?
 

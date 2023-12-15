@@ -46,3 +46,5 @@ http://api.z3r0d4y.com/v2/?api_name=zsc&payload=windows_x86/add_admin/xor_0x4142
 http://api.z3r0d4y.com/v2/
 POST: api_name=zsc&payload=perl/simple_hex&input=print%20%22a%22%3B%0Aif%20%281%3D%3D1%29%7B%0Aprint%20%22b%22%3B%0A%7D
 ```
+
+Maintainer: [https://www.secologist.com/](https://www.secologist.com/)
